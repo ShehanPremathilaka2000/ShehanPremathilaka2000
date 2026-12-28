@@ -18,9 +18,9 @@ Make a guess, then open the question to see the answer.
 
 <!-- question -->
 <details>
-<summary><strong>Trading · Can an order be both filled and cancelled?</strong></summary>
+<summary><strong>Corporate actions · When do two halves produce a different result from one whole?</strong></summary>
 
-Yes, in part. Suppose 40 of 100 shares trade before the exchange accepts a cancellation. The 40 stand. Only the remaining 60 are cancelled. A screen that shows just “Cancelled” can hide a real position.
+Imagine two sub-accounts with one share each in a 3-for-2 split. Each is entitled to 1.5 shares. If fractions are paid in cash per sub-account, the result is two shares plus cash for two halves. Aggregate first and you get three shares. The event rules determine which result is correct.
 
 </details>
 <!-- /question -->
@@ -70,10 +70,66 @@ I'm also interested in computer vision, OCR and how we can evaluate AI-generated
 
 </details>
 
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img width="56%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ShehanPremathilaka2000&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub statistics" />
+  <img width="40%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShehanPremathilaka2000&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" alt="Most used languages in public repositories" />
+</div>
+
+<div align="center">
+  <img width="67%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShehanPremathilaka2000&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
+</div>
+
+### 🤖 Meet Scout
+
+Scout scans my GitHub activity, one week at a time. The brighter the square, the more contributions I made that day.
+
+<img width="100%" src="./scout.svg" alt="Scout, a small robot with a mint scanner and a violet trail, follows the most active day of each week." />
+
+## 🌃 My GitHub skyline
+
+This skyline tracks my public GitHub activity.
+
+<!-- skyline -->
+<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-28. 19 contributions on 8 active days." />
+
+<details>
+<summary><strong>Explore the skyline · languages and daily activity</strong></summary>
+
+Taller buildings mean more contributions. The newest week is on the right. Each window represents a day, from oldest to newest down the building.
+
+**Primary languages of my public projects**
+
+| Language | Repositories |
+| --- | ---: |
+| Java | 5 |
+| Go | 2 |
+| C++ | 1 |
+| Jupyter Notebook | 1 |
+| JavaScript | 1 |
+| TypeScript | 1 |
+| Roff | 1 |
+| Python | 1 |
+
+Forks and repositories without a detected language are excluded.
+
+**Daily contributions over the last four weeks**
+
+| Week ending | Tue | Wed | Thu | Fri | Sat | Sun | Mon |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-21 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-07 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+</details>
+<!-- /skyline -->
+
 ## ☕ While the tests run…
 
 <!-- joke -->
-<img src="./jokes/01.gif" width="100%" alt="My AI agent fixed every failing test. It deleted the test folder." />
+<img src="./jokes/02.gif" width="100%" alt="I asked for a small change in React. Now the whole family is re-rendering." />
 <!-- /joke -->
 
 ## 🤝 Let's build something together

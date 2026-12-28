@@ -1,7 +1,13 @@
 name: Daily profile
 on:
+  push:
+    paths:
+      - 'skyline.py'
+      - 'scout.py'
+      - '.github/workflows/daily.yml'
   schedule:
-    - cron: '47 18 * * *' # 00:17 Asia/Colombo
+    - cron: "47 18 * * *" # 00:17 Asia/Colombo
+    - cron: '47 00 * * *' # 06:17 Asia/Colombo
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,12 +19,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh question and joke
+      - name: Rotate today's question and joke
+        run: python3 rotate.py
+      - name: Draw the last 52 weeks
+        id: city
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 skyline.py
+      - name: Publish changes
         run: |
-          python3 rotate.py
-          git add README.md
+          git add README.md skyline.svg scout.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh daily question and developer joke"
+          git commit -m "Refresh Scout, skyline and daily features"
           git push
+      - if: steps.city.outcome == 'failure'
+        run: |
+          echo "::error::Skyline refresh failed. Check the API output."
+          exit 1
