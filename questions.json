@@ -1,0 +1,50 @@
+[
+  [
+    "Trading · Can an order be both filled and cancelled?",
+    "Yes, in part. Suppose 40 of 100 shares trade before the exchange accepts a cancellation. The 40 stand. Only the remaining 60 are cancelled. A screen that shows just “Cancelled” can hide a real position."
+  ],
+  [
+    "Corporate actions · When do two halves produce a different result from one whole?",
+    "Imagine two sub-accounts with one share each in a 3-for-2 split. Each is entitled to 1.5 shares. If fractions are paid in cash per sub-account, the result is two shares plus cash for two halves. Aggregate first and you get three shares. The event rules determine which result is correct."
+  ],
+  [
+    "Distributed systems · The API timed out. Did the order fail?",
+    "A timeout tells you the caller stopped waiting. The order might already have reached the market. Before retrying, I'd check the original order ID and reconcile its status. Otherwise one click could become two orders."
+  ],
+  [
+    "AI automation · The agent clicked every button. Did the test pass?",
+    "Only if we verified the outcome. A success message can appear while the wrong account is updated. A useful test checks the resulting state, including what should have stayed unchanged."
+  ],
+  [
+    "Trading · Can two people buy $100 of the same stock and get different quantities?",
+    "Yes. Ignoring fees and rounding, $100 buys 2.5 shares at $40 but only 2 at $50. With a notional order, the cash amount is fixed and the execution price determines the quantity."
+  ],
+  [
+    "Corporate actions · Can reversing a split accidentally erase a trade?",
+    "Suppose a split takes a holding from 10 to 20 shares. The investor then buys 3 more. Restoring the old snapshot of 10 would discard the later trade. A reversal has to account for activity since the event."
+  ],
+  [
+    "Trading · Can one order have three execution prices?",
+    "Yes. A buy limit of $12 can match sellers at $10, $11 and $12. If 10 shares fill at each price, the average is $11. The limit sets a ceiling, not a single execution price."
+  ],
+  [
+    "Corporate actions · Can a reverse split leave an investor with no shares?",
+    "In a 1-for-10 reverse split, 7 shares become an entitlement to 0.7 shares. If the event pays cash for fractions, the investor receives cash and holds zero whole shares."
+  ],
+  [
+    "Messaging · Can the same execution arrive twice?",
+    "A message replay can deliver the same execution report again. A second delivery should not create a second trade. The system needs to recognize replays while still processing genuine corrections."
+  ],
+  [
+    "Corporate actions · Why can a shared cash account make a reversal tricky?",
+    "Two sub-accounts can receive separate entitlements into the same cash account. If only one entitlement is reversed, matching on cash account alone is ambiguous. Linking the debit to the original credit makes the intended reversal clear."
+  ],
+  [
+    "Trading · Can an order expire after it has already traded?",
+    "Yes. If 12 of 20 shares execute before a day order expires, only the remaining 8 expire. The 12 executed shares still count toward the position."
+  ],
+  [
+    "Corporate actions · Can rounding three small payments create an extra cent?",
+    "With half-up rounding, three entitlements of $0.005 become $0.03 if rounded separately. Summed first, $0.015 rounds to $0.02. That single cent tells you why the rounding rule must specify the level at which it applies."
+  ]
+]
