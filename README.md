@@ -18,9 +18,9 @@ Make a guess, then open the question to see the answer.
 
 <!-- question -->
 <details>
-<summary><strong>Corporate actions · When do two halves produce a different result from one whole?</strong></summary>
+<summary><strong>Distributed systems · The API timed out. Did the order fail?</strong></summary>
 
-Imagine two sub-accounts with one share each in a 3-for-2 split. Each is entitled to 1.5 shares. If fractions are paid in cash per sub-account, the result is two shares plus cash for two halves. Aggregate first and you get three shares. The event rules determine which result is correct.
+A timeout tells you the caller stopped waiting. The order might already have reached the market. Before retrying, I'd check the original order ID and reconcile its status. Otherwise one click could become two orders.
 
 </details>
 <!-- /question -->
@@ -129,7 +129,7 @@ Forks and repositories without a detected language are excluded.
 ## ☕ While the tests run…
 
 <!-- joke -->
-<img src="./jokes/02.gif" width="100%" alt="I asked for a small change in React. Now the whole family is re-rendering." />
+<img src="./jokes/03.gif" width="100%" alt="My database and I are taking a break. We had too many unresolved transactions." />
 <!-- /joke -->
 
 ## 🤝 Let's build something together
