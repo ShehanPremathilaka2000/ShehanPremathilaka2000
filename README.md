@@ -18,9 +18,9 @@ Make a guess, then open the question to see the answer.
 
 <!-- question -->
 <details>
-<summary><strong>AI automation · The agent clicked every button. Did the test pass?</strong></summary>
+<summary><strong>Trading · Can two people buy $100 of the same stock and get different quantities?</strong></summary>
 
-Only if we verified the outcome. A success message can appear while the wrong account is updated. A useful test checks the resulting state, including what should have stayed unchanged.
+Yes. Ignoring fees and rounding, $100 buys 2.5 shares at $40 but only 2 at $50. With a notional order, the cash amount is fixed and the execution price determines the quantity.
 
 </details>
 <!-- /question -->
@@ -129,7 +129,7 @@ Forks and repositories without a detected language are excluded.
 ## ☕ While the tests run…
 
 <!-- joke -->
-<img src="./jokes/04.gif" width="100%" alt="I sent a joke over a message queue. I sent a joke over a message queue." />
+<img src="./jokes/05.gif" width="100%" alt="My model scored 100% on the test set. We had a long talk about data leakage." />
 <!-- /joke -->
 
 ## 🤝 Let's build something together
