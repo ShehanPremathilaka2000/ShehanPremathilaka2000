@@ -18,9 +18,9 @@ Make a guess, then open the question to see the answer.
 
 <!-- question -->
 <details>
-<summary><strong>Distributed systems · The API timed out. Did the order fail?</strong></summary>
+<summary><strong>AI automation · The agent clicked every button. Did the test pass?</strong></summary>
 
-A timeout tells you the caller stopped waiting. The order might already have reached the market. Before retrying, I'd check the original order ID and reconcile its status. Otherwise one click could become two orders.
+Only if we verified the outcome. A success message can appear while the wrong account is updated. A useful test checks the resulting state, including what should have stayed unchanged.
 
 </details>
 <!-- /question -->
@@ -92,7 +92,7 @@ Scout scans my GitHub activity, one week at a time. The brighter the square, the
 This skyline tracks my public GitHub activity.
 
 <!-- skyline -->
-<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-29. 19 contributions on 8 active days." />
+<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-30. 19 contributions on 8 active days." />
 
 <details>
 <summary><strong>Explore the skyline · languages and daily activity</strong></summary>
@@ -116,12 +116,12 @@ Forks and repositories without a detected language are excluded.
 
 **Daily contributions over the last four weeks**
 
-| Week ending | Wed | Thu | Fri | Sat | Sun | Mon | Tue |
+| Week ending | Thu | Fri | Sat | Sun | Mon | Tue | Wed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-08 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-09 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 <!-- /skyline -->
@@ -129,7 +129,7 @@ Forks and repositories without a detected language are excluded.
 ## ☕ While the tests run…
 
 <!-- joke -->
-<img src="./jokes/03.gif" width="100%" alt="My database and I are taking a break. We had too many unresolved transactions." />
+<img src="./jokes/04.gif" width="100%" alt="I sent a joke over a message queue. I sent a joke over a message queue." />
 <!-- /joke -->
 
 ## 🤝 Let's build something together
