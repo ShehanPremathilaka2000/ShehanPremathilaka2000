@@ -92,7 +92,7 @@ Scout scans my GitHub activity, one week at a time. The brighter the square, the
 This skyline tracks my public GitHub activity.
 
 <!-- skyline -->
-<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-30. 19 contributions on 8 active days." />
+<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-31. 19 contributions on 8 active days." />
 
 <details>
 <summary><strong>Explore the skyline · languages and daily activity</strong></summary>
@@ -116,12 +116,12 @@ Forks and repositories without a detected language are excluded.
 
 **Daily contributions over the last four weeks**
 
-| Week ending | Thu | Fri | Sat | Sun | Mon | Tue | Wed |
+| Week ending | Fri | Sat | Sun | Mon | Tue | Wed | Thu |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-09 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 <!-- /skyline -->
