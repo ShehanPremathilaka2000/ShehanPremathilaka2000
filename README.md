@@ -18,9 +18,9 @@ Make a guess, then open the question to see the answer.
 
 <!-- question -->
 <details>
-<summary><strong>Trading · Can two people buy $100 of the same stock and get different quantities?</strong></summary>
+<summary><strong>Corporate actions · Can reversing a split accidentally erase a trade?</strong></summary>
 
-Yes. Ignoring fees and rounding, $100 buys 2.5 shares at $40 but only 2 at $50. With a notional order, the cash amount is fixed and the execution price determines the quantity.
+Suppose a split takes a holding from 10 to 20 shares. The investor then buys 3 more. Restoring the old snapshot of 10 would discard the later trade. A reversal has to account for activity since the event.
 
 </details>
 <!-- /question -->
@@ -92,7 +92,7 @@ Scout scans my GitHub activity, one week at a time. The brighter the square, the
 This skyline tracks my public GitHub activity.
 
 <!-- skyline -->
-<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2026-12-31. 19 contributions on 8 active days." />
+<img width="100%" src="./skyline.svg" alt="GitHub skyline over 52 weeks through 2027-01-01. 19 contributions on 8 active days." />
 
 <details>
 <summary><strong>Explore the skyline · languages and daily activity</strong></summary>
@@ -116,12 +116,12 @@ Forks and repositories without a detected language are excluded.
 
 **Daily contributions over the last four weeks**
 
-| Week ending | Fri | Sat | Sun | Mon | Tue | Wed | Thu |
+| Week ending | Sat | Sun | Mon | Tue | Wed | Thu | Fri |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2027-01-01 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 <!-- /skyline -->
@@ -129,7 +129,7 @@ Forks and repositories without a detected language are excluded.
 ## ☕ While the tests run…
 
 <!-- joke -->
-<img src="./jokes/05.gif" width="100%" alt="My model scored 100% on the test set. We had a long talk about data leakage." />
+<img src="./jokes/06.gif" width="100%" alt="I named a variable ‘temporary’ in 2023. It’s now a senior member of the codebase." />
 <!-- /joke -->
 
 ## 🤝 Let's build something together
